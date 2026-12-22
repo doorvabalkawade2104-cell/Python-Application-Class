@@ -1,0 +1,2195 @@
+--------------------------------------------------
+---- Marvellous Platform Survillence System ----
+Log file gets created at : 2026-07-27_00-57-51
+--------------------------------------------------
+
+---------------- System Report -----------------
+Number of active CPU cores : 12
+CPU Usage : 8.3 %
+--------------------------------------------------
+RAM Usage : 75.0 %
+Total RAM available : 16888967168
+--------------------------------------------------
+Network Usage Report
+Sent : 33.68 MB
+Receive : 578.19 MB
+PID : 0
+Name : System Idle Process
+User Name : NT AUTHORITY\SYSTEM
+Status : running
+CPU usage : 1110.00
+RAM usage : 0.00
+--------------------------------------------------
+PID : 4
+Name : System
+User Name : NT AUTHORITY\SYSTEM
+Status : running
+CPU usage : 11.40
+RAM usage : 0.03
+--------------------------------------------------
+PID : 188
+Name : 
+User Name : None
+Status : stopped
+CPU usage : 0.00
+RAM usage : 0.34
+--------------------------------------------------
+PID : 232
+Name : Registry
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.31
+--------------------------------------------------
+PID : 432
+Name : WhatsApp.Root.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 1.67
+--------------------------------------------------
+PID : 684
+Name : dwm.exe
+User Name : None
+Status : running
+CPU usage : 11.60
+RAM usage : 0.94
+--------------------------------------------------
+PID : 792
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.08
+--------------------------------------------------
+PID : 816
+Name : smss.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.01
+--------------------------------------------------
+PID : 1052
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.04
+--------------------------------------------------
+PID : 1288
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.07
+--------------------------------------------------
+PID : 1292
+Name : csrss.exe
+User Name : None
+Status : running
+CPU usage : 0.10
+RAM usage : 0.05
+--------------------------------------------------
+PID : 1400
+Name : wininit.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.06
+--------------------------------------------------
+PID : 1476
+Name : services.exe
+User Name : None
+Status : running
+CPU usage : 0.30
+RAM usage : 0.13
+--------------------------------------------------
+PID : 1484
+Name : LsaIso.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.03
+--------------------------------------------------
+PID : 1504
+Name : lsass.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.21
+--------------------------------------------------
+PID : 1532
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.10
+--------------------------------------------------
+PID : 1568
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.11
+--------------------------------------------------
+PID : 1640
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.29
+--------------------------------------------------
+PID : 1660
+Name : fontdrvhost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.03
+--------------------------------------------------
+PID : 1708
+Name : WUDFHost.exe
+User Name : None
+Status : running
+CPU usage : 0.10
+RAM usage : 0.14
+--------------------------------------------------
+PID : 1720
+Name : pet.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.05
+--------------------------------------------------
+PID : 1776
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.40
+RAM usage : 0.15
+--------------------------------------------------
+PID : 1816
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.08
+--------------------------------------------------
+PID : 1904
+Name : WUDFHost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.06
+--------------------------------------------------
+PID : 2104
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.09
+--------------------------------------------------
+PID : 2120
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.10
+--------------------------------------------------
+PID : 2224
+Name : svchost.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.11
+--------------------------------------------------
+PID : 2248
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.60
+RAM usage : 0.08
+--------------------------------------------------
+PID : 2328
+Name : msedgewebview2.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.08
+--------------------------------------------------
+PID : 2364
+Name : IntelCpHDCPSvc.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.05
+--------------------------------------------------
+PID : 2372
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.09
+--------------------------------------------------
+PID : 2380
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.10
+RAM usage : 0.07
+--------------------------------------------------
+PID : 2396
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.07
+--------------------------------------------------
+PID : 2468
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.04
+--------------------------------------------------
+PID : 2548
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.11
+--------------------------------------------------
+PID : 2556
+Name : chrome.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.57
+--------------------------------------------------
+PID : 2560
+Name : RuntimeBroker.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.13
+--------------------------------------------------
+PID : 2564
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.15
+--------------------------------------------------
+PID : 2688
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.15
+--------------------------------------------------
+PID : 2744
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.05
+--------------------------------------------------
+PID : 2852
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.06
+--------------------------------------------------
+PID : 2904
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.07
+--------------------------------------------------
+PID : 3076
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.09
+--------------------------------------------------
+PID : 3148
+Name : conhost.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.04
+--------------------------------------------------
+PID : 3276
+Name : NVDisplay.Container.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.33
+--------------------------------------------------
+PID : 3496
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.08
+--------------------------------------------------
+PID : 3512
+Name : AsusCertService.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.06
+--------------------------------------------------
+PID : 3520
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.14
+--------------------------------------------------
+PID : 3576
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.13
+--------------------------------------------------
+PID : 3596
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.07
+--------------------------------------------------
+PID : 3616
+Name : wps.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.10
+RAM usage : 0.46
+--------------------------------------------------
+PID : 3660
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.17
+--------------------------------------------------
+PID : 3748
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.05
+--------------------------------------------------
+PID : 3756
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.12
+--------------------------------------------------
+PID : 3764
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.07
+--------------------------------------------------
+PID : 3772
+Name : dasHost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.10
+--------------------------------------------------
+PID : 3808
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.07
+--------------------------------------------------
+PID : 3880
+Name : MemCompression
+User Name : None
+Status : running
+CPU usage : 0.20
+RAM usage : 4.33
+--------------------------------------------------
+PID : 3928
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.08
+--------------------------------------------------
+PID : 3960
+Name : igfxCUIServiceN.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.08
+--------------------------------------------------
+PID : 4012
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.07
+--------------------------------------------------
+PID : 4020
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.08
+--------------------------------------------------
+PID : 4248
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.24
+--------------------------------------------------
+PID : 4260
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.08
+--------------------------------------------------
+PID : 4272
+Name : Code.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 3.74
+--------------------------------------------------
+PID : 4416
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.16
+--------------------------------------------------
+PID : 4424
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.06
+--------------------------------------------------
+PID : 4472
+Name : msedgewebview2.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.62
+--------------------------------------------------
+PID : 4516
+Name : AsusOptimization.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.07
+--------------------------------------------------
+PID : 4524
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.13
+--------------------------------------------------
+PID : 4596
+Name : spoolsv.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.20
+--------------------------------------------------
+PID : 4628
+Name : csrss.exe
+User Name : None
+Status : running
+CPU usage : 0.40
+RAM usage : 0.06
+--------------------------------------------------
+PID : 4652
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.19
+--------------------------------------------------
+PID : 4656
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.05
+--------------------------------------------------
+PID : 4668
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.06
+--------------------------------------------------
+PID : 4784
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.18
+--------------------------------------------------
+PID : 4832
+Name : msedge.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.08
+--------------------------------------------------
+PID : 4844
+Name : wpscloudsvr.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 1.20
+RAM usage : 0.06
+--------------------------------------------------
+PID : 4956
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.06
+--------------------------------------------------
+PID : 4988
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.04
+--------------------------------------------------
+PID : 5024
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.05
+--------------------------------------------------
+PID : 5044
+Name : AsusPTPService.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.04
+--------------------------------------------------
+PID : 5088
+Name : AsusSoftwareManagerAgent.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.42
+--------------------------------------------------
+PID : 5092
+Name : Code.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.20
+--------------------------------------------------
+PID : 5128
+Name : AsusSystemDiagnosis.exe
+User Name : None
+Status : running
+CPU usage : 0.90
+RAM usage : 0.12
+--------------------------------------------------
+PID : 5136
+Name : armsvc.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.13
+--------------------------------------------------
+PID : 5144
+Name : AsusSoftwareManager.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.15
+--------------------------------------------------
+PID : 5152
+Name : AsusSwitch.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.08
+--------------------------------------------------
+PID : 5180
+Name : AsusAppService.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.18
+--------------------------------------------------
+PID : 5192
+Name : ArmouryCrateControlInterface.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.08
+--------------------------------------------------
+PID : 5204
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.20
+RAM usage : 0.42
+--------------------------------------------------
+PID : 5212
+Name : OfficeClickToRun.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.32
+--------------------------------------------------
+PID : 5220
+Name : AsusSystemAnalysis.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.13
+--------------------------------------------------
+PID : 5236
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.34
+--------------------------------------------------
+PID : 5248
+Name : DtsApo4Service.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 1.42
+--------------------------------------------------
+PID : 5296
+Name : UserOOBEBroker.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.07
+--------------------------------------------------
+PID : 5328
+Name : powershell.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.41
+--------------------------------------------------
+PID : 5384
+Name : GameInputRedistService.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.08
+--------------------------------------------------
+PID : 5396
+Name : GameSDK.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.06
+--------------------------------------------------
+PID : 5456
+Name : OneApp.IGCC.WinService.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.25
+--------------------------------------------------
+PID : 5496
+Name : IntelAudioService.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.21
+--------------------------------------------------
+PID : 5508
+Name : chrome.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.86
+--------------------------------------------------
+PID : 5524
+Name : igfxEMN.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.12
+--------------------------------------------------
+PID : 5548
+Name : Code.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.10
+RAM usage : 0.93
+--------------------------------------------------
+PID : 5584
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.09
+--------------------------------------------------
+PID : 5592
+Name : svchost.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.25
+--------------------------------------------------
+PID : 5608
+Name : jhi_service.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.05
+--------------------------------------------------
+PID : 5652
+Name : servicehost.exe
+User Name : None
+Status : running
+CPU usage : 0.10
+RAM usage : 0.28
+--------------------------------------------------
+PID : 5664
+Name : MpDefenderCoreService.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.15
+--------------------------------------------------
+PID : 5760
+Name : RstMwService.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.07
+--------------------------------------------------
+PID : 5776
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.07
+--------------------------------------------------
+PID : 5784
+Name : RtkAudUService64.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.10
+--------------------------------------------------
+PID : 5800
+Name : TbtP2pShortcutService.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.05
+--------------------------------------------------
+PID : 5808
+Name : WindowsTerminal.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.50
+RAM usage : 0.93
+--------------------------------------------------
+PID : 5856
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.08
+--------------------------------------------------
+PID : 5892
+Name : msedge.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.26
+--------------------------------------------------
+PID : 5904
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.04
+--------------------------------------------------
+PID : 5924
+Name : ShellHost.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.31
+--------------------------------------------------
+PID : 5992
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.50
+RAM usage : 0.20
+--------------------------------------------------
+PID : 6008
+Name : CrossDeviceService.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.10
+RAM usage : 0.62
+--------------------------------------------------
+PID : 6048
+Name : WMIRegistrationService.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.10
+--------------------------------------------------
+PID : 6056
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.17
+--------------------------------------------------
+PID : 6104
+Name : AsMonitorControl.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.02
+--------------------------------------------------
+PID : 6296
+Name : MsMpEng.exe
+User Name : None
+Status : running
+CPU usage : 2.50
+RAM usage : 2.33
+--------------------------------------------------
+PID : 6376
+Name : PhoneExperienceHost.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 1.01
+--------------------------------------------------
+PID : 6380
+Name : msedgewebview2.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.08
+--------------------------------------------------
+PID : 6452
+Name : chrome.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.62
+--------------------------------------------------
+PID : 6552
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.07
+--------------------------------------------------
+PID : 6744
+Name : svchost.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.07
+--------------------------------------------------
+PID : 6748
+Name : gamingservices.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.27
+--------------------------------------------------
+PID : 7000
+Name : NVDisplay.Container.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.34
+--------------------------------------------------
+PID : 7124
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.04
+--------------------------------------------------
+PID : 7160
+Name : esif_uf.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.05
+--------------------------------------------------
+PID : 7384
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.07
+--------------------------------------------------
+PID : 7824
+Name : SearchFilterHost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.08
+--------------------------------------------------
+PID : 8032
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.09
+--------------------------------------------------
+PID : 8196
+Name : msedgewebview2.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 3.74
+--------------------------------------------------
+PID : 8464
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.06
+--------------------------------------------------
+PID : 8468
+Name : NgcIso.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.03
+--------------------------------------------------
+PID : 8756
+Name : gamingservicesnet.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.08
+--------------------------------------------------
+PID : 9072
+Name : unsecapp.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.07
+--------------------------------------------------
+PID : 9272
+Name : WmiPrvSE.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.10
+--------------------------------------------------
+PID : 9280
+Name : WidgetService.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.15
+--------------------------------------------------
+PID : 9356
+Name : FileCoAuth.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.20
+RAM usage : 0.32
+--------------------------------------------------
+PID : 9860
+Name : SystemSettings.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 1.27
+--------------------------------------------------
+PID : 9964
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.23
+--------------------------------------------------
+PID : 10100
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.21
+--------------------------------------------------
+PID : 10188
+Name : ms-teams.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.17
+--------------------------------------------------
+PID : 10316
+Name : svchost.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.15
+--------------------------------------------------
+PID : 10388
+Name : promecefpluginhost.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.34
+--------------------------------------------------
+PID : 10464
+Name : ArmouryCrate.UserSessionHelper.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.30
+RAM usage : 0.56
+--------------------------------------------------
+PID : 10528
+Name : conhost.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.05
+--------------------------------------------------
+PID : 10572
+Name : LockApp.exe
+User Name : DOORVA\doorv
+Status : stopped
+CPU usage : 0.00
+RAM usage : 0.49
+--------------------------------------------------
+PID : 10640
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.12
+--------------------------------------------------
+PID : 10876
+Name : ctfmon.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.10
+RAM usage : 0.21
+--------------------------------------------------
+PID : 10964
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.21
+--------------------------------------------------
+PID : 11004
+Name : AggregatorHost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.11
+--------------------------------------------------
+PID : 11044
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.10
+--------------------------------------------------
+PID : 11100
+Name : wps.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.23
+--------------------------------------------------
+PID : 11176
+Name : msedgewebview2.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.13
+--------------------------------------------------
+PID : 11232
+Name : GameInputSvc.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.05
+--------------------------------------------------
+PID : 11256
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.28
+--------------------------------------------------
+PID : 11372
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.11
+--------------------------------------------------
+PID : 11408
+Name : Code.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.95
+--------------------------------------------------
+PID : 11448
+Name : elevation_service.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.07
+--------------------------------------------------
+PID : 11540
+Name : ACSetup.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.48
+--------------------------------------------------
+PID : 11608
+Name : chrome.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.20
+--------------------------------------------------
+PID : 11748
+Name : SearchFilterHost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.07
+--------------------------------------------------
+PID : 11788
+Name : AsusOptimizationStartupTask.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.13
+--------------------------------------------------
+PID : 11860
+Name : chrome.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.20
+RAM usage : 0.53
+--------------------------------------------------
+PID : 12080
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.19
+--------------------------------------------------
+PID : 12096
+Name : msedge.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.46
+--------------------------------------------------
+PID : 12184
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.08
+--------------------------------------------------
+PID : 12188
+Name : SearchHost.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.94
+--------------------------------------------------
+PID : 12348
+Name : backgroundTaskHost.exe
+User Name : DOORVA\doorv
+Status : stopped
+CPU usage : 0.00
+RAM usage : 0.31
+--------------------------------------------------
+PID : 12372
+Name : ms-teams.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.10
+--------------------------------------------------
+PID : 12408
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.19
+--------------------------------------------------
+PID : 12492
+Name : RuntimeBroker.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.15
+--------------------------------------------------
+PID : 12532
+Name : browserhost.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.12
+--------------------------------------------------
+PID : 12660
+Name : Code.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.10
+RAM usage : 0.58
+--------------------------------------------------
+PID : 12740
+Name : mmgaserver.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.39
+--------------------------------------------------
+PID : 12964
+Name : msedgewebview2.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.04
+--------------------------------------------------
+PID : 13004
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.45
+--------------------------------------------------
+PID : 13028
+Name : msedgewebview2.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.30
+--------------------------------------------------
+PID : 13236
+Name : AsusSwitchAgent.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.04
+--------------------------------------------------
+PID : 13256
+Name : RtkAudUService64.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.12
+--------------------------------------------------
+PID : 13396
+Name : OneDrive.Sync.Service.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.10
+RAM usage : 0.34
+--------------------------------------------------
+PID : 13448
+Name : StartMenuExperienceHost.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 1.14
+--------------------------------------------------
+PID : 13488
+Name : SecurityHealthSystray.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.08
+--------------------------------------------------
+PID : 13832
+Name : msedgewebview2.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.13
+--------------------------------------------------
+PID : 13928
+Name : WmiPrvSE.exe
+User Name : None
+Status : running
+CPU usage : 0.80
+RAM usage : 0.24
+--------------------------------------------------
+PID : 14028
+Name : RuntimeBroker.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.44
+--------------------------------------------------
+PID : 14048
+Name : RtkAudUService64.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.12
+--------------------------------------------------
+PID : 14108
+Name : msiexec.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.18
+--------------------------------------------------
+PID : 14208
+Name : msedgewebview2.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.95
+--------------------------------------------------
+PID : 14260
+Name : ArmourySwAgent.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.18
+--------------------------------------------------
+PID : 14340
+Name : RuntimeBroker.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.29
+--------------------------------------------------
+PID : 14740
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.51
+--------------------------------------------------
+PID : 14792
+Name : fontdrvhost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.05
+--------------------------------------------------
+PID : 14816
+Name : SecurityHealthService.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.16
+--------------------------------------------------
+PID : 14848
+Name : msedgewebview2.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.27
+--------------------------------------------------
+PID : 14992
+Name : iCloudCKKS.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.11
+--------------------------------------------------
+PID : 15164
+Name : NisSrv.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.09
+--------------------------------------------------
+PID : 15308
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.05
+--------------------------------------------------
+PID : 15312
+Name : msedge.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.17
+--------------------------------------------------
+PID : 15344
+Name : msedgewebview2.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.32
+--------------------------------------------------
+PID : 15748
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.06
+--------------------------------------------------
+PID : 15808
+Name : msedgewebview2.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 1.05
+--------------------------------------------------
+PID : 15884
+Name : chrome.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 9.40
+RAM usage : 2.59
+--------------------------------------------------
+PID : 15896
+Name : AppActions.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.24
+--------------------------------------------------
+PID : 15912
+Name : RuntimeBroker.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.14
+--------------------------------------------------
+PID : 15920
+Name : powershell.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.28
+--------------------------------------------------
+PID : 15980
+Name : chrome.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.20
+RAM usage : 0.33
+--------------------------------------------------
+PID : 16056
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.10
+--------------------------------------------------
+PID : 16232
+Name : mscopilot_proxy.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.09
+--------------------------------------------------
+PID : 16388
+Name : RuntimeBroker.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.29
+--------------------------------------------------
+PID : 16968
+Name : Code.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.70
+RAM usage : 1.81
+--------------------------------------------------
+PID : 17164
+Name : msedgewebview2.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 1.00
+--------------------------------------------------
+PID : 17236
+Name : ShellExperienceHost.exe
+User Name : DOORVA\doorv
+Status : stopped
+CPU usage : 0.00
+RAM usage : 0.46
+--------------------------------------------------
+PID : 17396
+Name : svchost.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.05
+--------------------------------------------------
+PID : 17404
+Name : ApplicationFrameHost.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.35
+--------------------------------------------------
+PID : 17572
+Name : AsHotplugCtrl.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.02
+--------------------------------------------------
+PID : 17592
+Name : msedgewebview2.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.08
+--------------------------------------------------
+PID : 17672
+Name : svchost.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.19
+--------------------------------------------------
+PID : 17752
+Name : ASUSSmartDisplayControl.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.03
+--------------------------------------------------
+PID : 17832
+Name : msedgewebview2.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.06
+--------------------------------------------------
+PID : 17876
+Name : wps.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.80
+RAM usage : 0.42
+--------------------------------------------------
+PID : 17920
+Name : msedgewebview2.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.46
+--------------------------------------------------
+PID : 18136
+Name : msedge.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.91
+--------------------------------------------------
+PID : 18140
+Name : SearchProtocolHost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.13
+--------------------------------------------------
+PID : 18272
+Name : SearchIndexer.exe
+User Name : None
+Status : running
+CPU usage : 0.10
+RAM usage : 0.29
+--------------------------------------------------
+PID : 18364
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.07
+--------------------------------------------------
+PID : 18372
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.07
+--------------------------------------------------
+PID : 18456
+Name : conhost.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.13
+--------------------------------------------------
+PID : 18476
+Name : python3.12.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 4.40
+RAM usage : 0.19
+--------------------------------------------------
+PID : 18848
+Name : wps.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.36
+--------------------------------------------------
+PID : 18936
+Name : RuntimeBroker.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.21
+--------------------------------------------------
+PID : 18944
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.11
+--------------------------------------------------
+PID : 19076
+Name : AsusSwitchNet.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.07
+--------------------------------------------------
+PID : 19088
+Name : uihost.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.10
+RAM usage : 0.26
+--------------------------------------------------
+PID : 19248
+Name : msedgewebview2.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.13
+--------------------------------------------------
+PID : 19360
+Name : PSExpressBroker.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.68
+--------------------------------------------------
+PID : 19404
+Name : RuntimeBroker.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.13
+--------------------------------------------------
+PID : 19848
+Name : svchost.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.09
+--------------------------------------------------
+PID : 19936
+Name : msedgewebview2.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.22
+--------------------------------------------------
+PID : 19940
+Name : PSExpressCore.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 1.50
+RAM usage : 1.08
+--------------------------------------------------
+PID : 19976
+Name : CrossDeviceResume.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.34
+--------------------------------------------------
+PID : 20220
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.20
+--------------------------------------------------
+PID : 20356
+Name : AsusMyASUS.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 16.90
+RAM usage : 3.15
+--------------------------------------------------
+PID : 20392
+Name : iCloudHome.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.50
+--------------------------------------------------
+PID : 20460
+Name : msedge.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.27
+--------------------------------------------------
+PID : 20664
+Name : GameInputRedistService.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.10
+--------------------------------------------------
+PID : 20704
+Name : conhost.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.06
+--------------------------------------------------
+PID : 20752
+Name : svchost.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.24
+--------------------------------------------------
+PID : 20936
+Name : msedgewebview2.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.75
+--------------------------------------------------
+PID : 21024
+Name : Notepad.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.96
+--------------------------------------------------
+PID : 21104
+Name : svchost.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.10
+RAM usage : 0.20
+--------------------------------------------------
+PID : 21112
+Name : msedgewebview2.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.09
+--------------------------------------------------
+PID : 21136
+Name : GameInputSvc.exe
+User Name : None
+Status : running
+CPU usage : 0.10
+RAM usage : 0.14
+--------------------------------------------------
+PID : 21208
+Name : OpenConsole.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.07
+--------------------------------------------------
+PID : 21636
+Name : conhost.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.07
+--------------------------------------------------
+PID : 21728
+Name : wslservice.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.17
+--------------------------------------------------
+PID : 21808
+Name : OpenConsole.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.07
+--------------------------------------------------
+PID : 21884
+Name : WmiPrvSE.exe
+User Name : None
+Status : running
+CPU usage : 0.40
+RAM usage : 0.09
+--------------------------------------------------
+PID : 21920
+Name : winlogon.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.15
+--------------------------------------------------
+PID : 21928
+Name : cmd.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.08
+--------------------------------------------------
+PID : 21952
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.10
+RAM usage : 0.19
+--------------------------------------------------
+PID : 22252
+Name : Widgets.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.35
+--------------------------------------------------
+PID : 22408
+Name : sihost.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.32
+--------------------------------------------------
+PID : 22516
+Name : Code.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 1.37
+--------------------------------------------------
+PID : 22548
+Name : taskhostw.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.16
+--------------------------------------------------
+PID : 22560
+Name : TextInputHost.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.10
+RAM usage : 0.96
+--------------------------------------------------
+PID : 22900
+Name : qphrase.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.20
+RAM usage : 0.10
+--------------------------------------------------
+PID : 23156
+Name : promecefpluginhost.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.20
+--------------------------------------------------
+PID : 23196
+Name : RuntimeBroker.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.09
+--------------------------------------------------
+PID : 23244
+Name : msedge.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.12
+--------------------------------------------------
+PID : 23452
+Name : msedgewebview2.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.78
+--------------------------------------------------
+PID : 23472
+Name : chrome.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.50
+--------------------------------------------------
+PID : 23668
+Name : Code.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.63
+--------------------------------------------------
+PID : 23812
+Name : ArmouryCrate.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 1.07
+--------------------------------------------------
+PID : 23948
+Name : RuntimeBroker.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.20
+--------------------------------------------------
+PID : 23996
+Name : chrome.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 4.20
+RAM usage : 1.74
+--------------------------------------------------
+PID : 24040
+Name : explorer.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 2.30
+RAM usage : 2.85
+--------------------------------------------------
+PID : 24148
+Name : cmd.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.05
+--------------------------------------------------
+PID : 24316
+Name : msedgewebview2.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.70
+--------------------------------------------------
+PID : 24320
+Name : msedgewebview2.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.82
+--------------------------------------------------
+PID : 24344
+Name : ROGLiveService.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.26
+--------------------------------------------------
+PID : 24392
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.06
+--------------------------------------------------
+PID : 24660
+Name : chrome.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.13
+--------------------------------------------------
+PID : 24748
+Name : chrome.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.06
+--------------------------------------------------
+PID : 24792
+Name : Code.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.57
+--------------------------------------------------
+PID : 24924
+Name : AsusOSD.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.12
+--------------------------------------------------
+PID : 25052
+Name : ApplePhotoStreams.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.17
+--------------------------------------------------
+PID : 25184
+Name : ArmouryCrate.Service.exe
+User Name : None
+Status : running
+CPU usage : 0.10
+RAM usage : 0.59
+--------------------------------------------------
+PID : 25188
+Name : Code.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.31
+--------------------------------------------------
+PID : 25244
+Name : iCloudOutlookConfig64.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.10
+--------------------------------------------------
+PID : 25512
+Name : msedgewebview2.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.27
+--------------------------------------------------
+PID : 25788
+Name : SearchFilterHost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.08
+--------------------------------------------------
+PID : 25928
+Name : backgroundTaskHost.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.25
+--------------------------------------------------
+PID : 25972
+Name : chrome.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 2.10
+RAM usage : 1.60
+--------------------------------------------------
+PID : 26196
+Name : BackgroundTaskUWP.exe
+User Name : DOORVA\doorv
+Status : stopped
+CPU usage : 0.00
+RAM usage : 0.26
+--------------------------------------------------
+PID : 26336
+Name : cmd.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.05
+--------------------------------------------------
+PID : 26364
+Name : msedgewebview2.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.15
+--------------------------------------------------
+PID : 26424
+Name : AcPowerNotification.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.20
+RAM usage : 0.32
+--------------------------------------------------
+PID : 26448
+Name : msedgewebview2.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.51
+--------------------------------------------------
+PID : 26644
+Name : OpenConsole.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.14
+--------------------------------------------------
+PID : 26728
+Name : SearchFilterHost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.08
+--------------------------------------------------
+PID : 27028
+Name : backgroundTaskHost.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.43
+--------------------------------------------------
+PID : 27356
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.00
+RAM usage : 0.06
+--------------------------------------------------
+PID : 27596
+Name : msedgewebview2.exe
+User Name : DOORVA\doorv
+Status : running
+CPU usage : 0.00
+RAM usage : 0.14
+--------------------------------------------------
+PID : 27600
+Name : svchost.exe
+User Name : None
+Status : running
+CPU usage : 0.40
+RAM usage : 0.05
+--------------------------------------------------
+--------------------------------------------------
+--------------- End of Log File ----------------
+--------------------------------------------------

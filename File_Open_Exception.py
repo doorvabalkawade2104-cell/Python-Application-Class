@@ -1,0 +1,9 @@
+def main():
+    try:
+
+        open("Demo.txt","r")
+        print("File gets opened")
+    except FileNotFoundError as fobj:
+        print("File is not presnt in directory")
+if __name__ == "__main__":
+    main()
