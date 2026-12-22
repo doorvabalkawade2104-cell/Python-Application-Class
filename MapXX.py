@@ -1,0 +1,18 @@
+ChcekEven = lambda No:(No %2==0)
+
+Increment = lambda No: No+1
+
+def main():
+    Data = [13,12,8,10,11,20]
+    print("Input data is",Data)
+
+    Fdata = list(filter(ChcekEven,Data))
+
+    print("Data after filter:",Fdata)
+
+    MData = list(map(Increment,Fdata))
+
+    print("Data after map:",MData)
+
+if __name__ == "__main__":
+    main()
